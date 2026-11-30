@@ -192,7 +192,7 @@ A frontend application demonstrating interactive forms and client-side input val
 <img src="https://img.shields.io/badge/LINKEDIN-8B0000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://jahirusain.github.io/jahir_portfolio/">
 <img src="https://img.shields.io/badge/PORTFOLIO-FF0000?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"/>
 </a>
 
